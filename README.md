@@ -1,0 +1,1 @@
+# atividade-final-2026-autoria-web-danielaguiar
